@@ -11,6 +11,7 @@ const photoTransition = (delay: number): Transition => ({
 export function ExperienceSection() {
   return (
     <section
+      id="espaco"
       className="section-space"
       style={{ background: 'linear-gradient(135deg, #5c4a3a 0%, #4a3828 60%, #3d2e24 100%)' }}
     >
