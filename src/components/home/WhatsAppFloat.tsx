@@ -16,7 +16,7 @@ function WhatsAppIcon({ className }: { className?: string }) {
 
 export function WhatsAppFloat() {
   return (
-    <div className="fixed bottom-24 right-5 z-50 md:bottom-6 md:right-6">
+    <div className="fixed bottom-24 right-5 z-50 md:bottom-24 md:right-6">
       {/* Pulso externo */}
       <motion.span
         animate={{ scale: [1, 1.65, 1.65], opacity: [0.45, 0, 0] }}
