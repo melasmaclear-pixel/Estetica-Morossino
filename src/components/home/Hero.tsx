@@ -128,7 +128,9 @@ export function Hero() {
                   <img
                     src="/images/hero-thais.jpg"
                     alt="Thais Morossino"
-                    loading="lazy"
+                    loading="eager"
+                    fetchPriority="high"
+                    decoding="async"
                     className="absolute inset-0 h-full w-full object-cover object-top"
                   />
                 </div>
@@ -139,6 +141,7 @@ export function Hero() {
                       src="/images/hero-placa.jpg"
                       alt="Estética Morossino"
                       loading="lazy"
+                      decoding="async"
                       className="absolute inset-0 h-full w-full object-cover object-center"
                     />
                   </div>
