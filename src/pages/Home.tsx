@@ -9,7 +9,6 @@ import { FinalCTA } from '../components/home/FinalCTA'
 import { Hero } from '../components/home/Hero'
 import { MobileBookingBar } from '../components/home/MobileBookingBar'
 import { ResultsGallery } from '../components/home/ResultsGallery'
-import { Testimonials } from '../components/home/Testimonials'
 import { WhatsAppFloat } from '../components/home/WhatsAppFloat'
 import { Footer } from '../components/layout/Footer'
 import { Header } from '../components/layout/Header'
@@ -25,7 +24,6 @@ export default function Home() {
       <Differentials />
       <ResultsGallery />
       <ExperienceSection />
-      <Testimonials />
       <FAQ />
       <FinalCTA />
       <ContactPreview />
