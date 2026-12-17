@@ -54,7 +54,7 @@ const navLinks = [
   { href: '#sobre', label: 'Sobre' },
   { href: '#servicos', label: 'Serviços' },
   { href: '#galeria', label: 'Galeria' },
-  { href: '#depoimentos', label: 'Depoimentos' },
+  { href: '#espaco', label: 'O espaço' },
   { href: '#contato', label: 'Contato' },
 ]
 
