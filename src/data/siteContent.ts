@@ -5,7 +5,7 @@ export const services = [
     icon: 'Sparkles',
     description:
       'Mais comprimento, volume e presença com naturalidade, leveza e acabamento sofisticado.',
-    priceRange: 'A partir de R$ 350',
+    priceRange: 'Consulte pelo WhatsApp',
   },
   {
     slug: 'mechas',
@@ -13,7 +13,7 @@ export const services = [
     icon: 'Droplets',
     description:
       'Luminosidade estrategicamente criada para realçar seus traços com elegância e movimento.',
-    priceRange: 'A partir de R$ 180',
+    priceRange: 'Consulte pelo WhatsApp',
   },
   {
     slug: 'corte-finalizacao',
@@ -21,7 +21,7 @@ export const services = [
     icon: 'Scissors',
     description:
       'Um visual alinhado ao seu estilo, com caimento, leveza e expressão refinada.',
-    priceRange: 'A partir de R$ 80',
+    priceRange: 'Consulte pelo WhatsApp',
   },
   {
     slug: 'sobrancelhas',
@@ -29,7 +29,7 @@ export const services = [
     icon: 'Feather',
     description:
       'Definição precisa e harmoniosa para valorizar sua expressão de forma natural e sofisticada.',
-    priceRange: 'A partir de R$ 50',
+    priceRange: 'Consulte pelo WhatsApp',
   },
   {
     slug: 'cilios',
@@ -37,7 +37,7 @@ export const services = [
     icon: 'Eye',
     description:
       'Mais destaque para o olhar com acabamento delicado, elegante e pensado para sua rotina.',
-    priceRange: 'A partir de R$ 90',
+    priceRange: 'Consulte pelo WhatsApp',
   },
   {
     slug: 'unhas',
@@ -45,15 +45,15 @@ export const services = [
     icon: 'Gem',
     description:
       'Cuidado, acabamento impecável e um toque de elegância em cada detalhe.',
-    priceRange: 'A partir de R$ 60',
+    priceRange: 'Consulte pelo WhatsApp',
   },
 ]
 
 export const authorityStats = [
-  { value: '500+', numericValue: 500, suffix: '+', label: 'Clientes atendidas' },
-  { value: '8+', numericValue: 8, suffix: '+', label: 'Anos de experiência' },
-  { value: '98%', numericValue: 98, suffix: '%', label: 'Satisfação' },
-  { value: '5★', numericValue: 5, suffix: '★', label: 'Avaliação Google' },
+  { value: 'Beleza', label: 'Atendimento personalizado' },
+  { value: 'Cuidado', label: 'Atenção em cada detalhe' },
+  { value: 'MOROSSINO', label: 'Experiência premium' },
+  { value: 'Sapucaia', label: 'Centro · RS' },
 ]
 
 export const differentials = [
@@ -75,34 +75,7 @@ export const differentials = [
   {
     title: 'Autoestima em evidência',
     description:
-      'Mais do que mudança visual, uma experiência que devolve confiança e presença.',
-  },
-]
-
-export const testimonials = [
-  {
-    name: 'Ana Carolina',
-    initials: 'AC',
-    role: 'Cliente há 2 anos',
-    rating: 5,
-    date: 'Janeiro 2025',
-    text: 'Fui muito bem atendida e saí me sentindo maravilhosa. O cuidado com cada detalhe faz toda a diferença.',
-  },
-  {
-    name: 'Juliana Martins',
-    initials: 'JM',
-    role: 'Cliente há 1 ano',
-    rating: 4,
-    date: 'Fevereiro 2025',
-    text: 'Ambiente lindo, atendimento impecável e um resultado acima das minhas expectativas.',
-  },
-  {
-    name: 'Fernanda Lima',
-    initials: 'FL',
-    role: 'Cliente fiel',
-    rating: 5,
-    date: 'Março 2025',
-    text: 'É o tipo de lugar que faz você se sentir especial do início ao fim.',
+      'Mais do que mudança visual, uma experiência que valoriza seu estilo e sua individualidade.',
   },
 ]
 
@@ -110,17 +83,17 @@ export const faqs = [
   {
     question: 'Como faço para agendar um horário?',
     answer:
-      'Você pode agendar seu atendimento de forma rápida e prática pelo WhatsApp. Nossa equipe retorna para alinhar os detalhes e encontrar o melhor horário para você.',
+      'Escolha o serviço e envie sua solicitação pelo WhatsApp. Nossa equipe conversa com você para alinhar os detalhes e confirmar a disponibilidade.',
   },
   {
     question: 'Quais serviços o MOROSSINO oferece?',
     answer:
-      'O salão oferece atendimentos voltados à beleza e estética, incluindo cabelo, mechas, mega hair, sobrancelhas, cílios, unhas, maquiagem e estética facial.',
+      'O salão oferece atendimentos voltados à beleza, incluindo mega hair, mechas, corte e finalização, sobrancelhas, cílios e unhas. Consulte a equipe para confirmar os serviços disponíveis.',
   },
   {
     question: 'O atendimento é com horário marcado?',
     answer:
-      'Sim. Trabalhamos com agendamento para oferecer mais conforto, organização e uma experiência mais exclusiva.',
+      'O agendamento pelo WhatsApp ajuda a organizar seu atendimento. A equipe confirma diretamente com você o melhor horário disponível.',
   },
   {
     question: 'Onde o salão está localizado?',
@@ -129,6 +102,6 @@ export const faqs = [
   },
   {
     question: 'Qual é o horário de atendimento?',
-    answer: 'Atendemos de terça a sábado, das 9h às 20h.',
+    answer: 'O horário informado é de terça a sábado, das 9h às 20h. Confirme a disponibilidade pelo WhatsApp antes de se deslocar.',
   },
 ]
